@@ -47,7 +47,7 @@ class ComparableObject implements Comparable
         if (!$that instanceof self) {
             throw new IncomparableException('Can not be compared');
         }
-        if (!is_integer($that->value)) {
+        if (!is_int($that->value)) {
             throw new IncomparableException('Can not be compared');
         }
         if ($this->value < $that->value) {
